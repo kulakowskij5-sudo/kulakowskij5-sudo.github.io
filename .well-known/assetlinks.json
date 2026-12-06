@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kulakowskij5_sudo.twa",
+      "sha256_cert_fingerprints": [
+        "EBA012A9BF9F685D2905C9698D243FCA448BAC4756B1D8C6B2A5EA0A6C89750B"
+      ]
+    }
+  }
+]
